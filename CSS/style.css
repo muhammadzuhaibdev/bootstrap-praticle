@@ -1,0 +1,16 @@
+.navbar,
+footer {
+    background-color: #403d39;
+}
+
+.heroSection,
+.aboutSection,
+.contactSection {
+    background-color: #403d39;
+    color: white;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
